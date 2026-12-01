@@ -411,7 +411,7 @@
       "audioDelayMs": 0,
       "label": "Türkçe Dublaj · Dizigo",
       "lang": "tr",
-      "base": "https://www.dizigom.news",
+      "base": "https://dizigom2.biz",
       "domainKey": "DiziGomDub",
       "audioHeaders": {
         "Origin": "{base}",
