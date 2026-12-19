@@ -562,7 +562,7 @@
       "audioDelayMs": 0,
       "label": "Türkçe Dublaj · FilmC",
       "lang": "tr",
-      "base": "https://www.hdfilmcehennemi.nl",
+      "base": "https://www.hdfilmcehennemi.is",
       "domainKey": "HDFilmCehennemi",
       "audioHeaders": {
         "Origin": "{base}",
@@ -666,7 +666,7 @@
       "audioDelayMs": 0,
       "label": "Türkçe Dublaj · FilmC (R)",
       "lang": "tr",
-      "base": "https://www.hdfilmcehennemi.nl",
+      "base": "https://www.hdfilmcehennemi.is",
       "domainKey": "HDFilmCehennemi",
       "audioHeaders": {
         "Origin": "{base}",
@@ -786,7 +786,7 @@
       "audioDelayMs": 0,
       "label": "Türkçe Dublaj · FilmC",
       "lang": "tr",
-      "base": "https://www.hdfilmcehennemi.nl",
+      "base": "https://www.hdfilmcehennemi.is",
       "domainKey": "HDFilmCehennemi",
       "audioHeaders": {
         "Origin": "{base}",
